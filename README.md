@@ -1,26 +1,27 @@
 # Predictive Maintenance for Renewable Energy
 
-This project simulates how we can detect faults in Solar Inverters and Wind Turbines BEFORE they fail, using sensor data.
+This project simulates and predicts the health of renewable energy systems using Python and MATLAB.
 
-## What it does
-It generates real-time sensor data (Voltage, Current, Temperature, Vibration) every minute and flags anomalies.
+## What I Built
 
-## Files
-- `main_demo.py` - Solar Inverter Simulation
-    - Detects: Shaded Panel, Dirty Inverter, Overheating Bearing
-- `wind_turbine.py` - Wind Turbine Simulation
-    - Detects: Gearbox Wear, Overheating Bearing
-    - battery.py - Battery Storage Simulation
-    - Detects: Battery Degradation
+### Python Simulations
+- **battery.py** - Battery discharge and state-of-charge simulation
+- **wind_turbine.py** - Wind turbine power output simulation
+- **main_demo.py** - Main demo combining solar, wind and battery
 
-## Faults Detected
-1. **Shaded Panel:** Voltage drops from ~230V to 180V, Current drops
-2. **Dirty Inverter:** Temperature rises, Efficiency drops
-3. **Gearbox Wear:** Vibration rises above 4.0 mm/s
-4. **Overheating Bearing:** Temperature rises above 70°C, Current drops
+### MATLAB Simulations
+- **solarpaneltest.m** - Solar Panel I-V and P-V Curve. Result: Max Power 71.9W at 12.5V
+- **windturbinepowercurve.m** - Wind Turbine Power Curve (2kW). Result: 570W at 8 m/s wind
+- **batterychargingcurve.m** - Battery Charging Curve (100Ah). Result: Full charge at 14.4V
 
-## How to Run
-```bash
-pip install matplotlib
-python main_demo.py
-python wind_turbine.py
+## Tools Used
+- Python
+- MATLAB Online (Free)
+- GitHub
+
+## What I Learned
+- How solar panels reach Maximum Power Point
+- How wind turbines have cut-in, rated and cut-out speeds
+- How batteries charge with CC-CV method
+
+Built by Amaka - Aspiring Renewable Energy Engineer
