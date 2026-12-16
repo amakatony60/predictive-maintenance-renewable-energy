@@ -10,6 +10,8 @@ It generates real-time sensor data (Voltage, Current, Temperature, Vibration) ev
     - Detects: Shaded Panel, Dirty Inverter, Overheating Bearing
 - `wind_turbine.py` - Wind Turbine Simulation
     - Detects: Gearbox Wear, Overheating Bearing
+    - battery.py - Battery Storage Simulation
+    - Detects: Battery Degradation
 
 ## Faults Detected
 1. **Shaded Panel:** Voltage drops from ~230V to 180V, Current drops
