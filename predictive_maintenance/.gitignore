@@ -1,0 +1,14 @@
+
+# Raw SCADA dataset files
+/scada_data/*.csv
+
+# Derived model datasets
+/model_data/*.csv
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/

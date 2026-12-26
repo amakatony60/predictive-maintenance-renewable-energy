@@ -249,7 +249,7 @@ This suggests that the same recorded anomaly category may be associated with dif
 <details>
 <summary>Hydraulic anomaly sensor comparison</summary>
 
-![Sensor Changes During Hydraulic Anomaly Events](visualizations/hydraulic_sensor_changes.png)
+![Sensor Changes During Hydraulic Anomaly Events](predictive_maintenance/visualizations/hydraulic_sensor_changes.png)
 
 The chart compares the change in average sensor temperature between selected normal and hydraulic anomaly periods for the two turbines.
 
